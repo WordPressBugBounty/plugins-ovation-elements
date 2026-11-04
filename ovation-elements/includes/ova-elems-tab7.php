@@ -30,7 +30,7 @@
         <div class="ova-elems-services-tab-card-footer">
             <a href=<?= OVA_ELEMS_SERVICES_URL . '/wordpress-quick-setup' ?> target="_blank"
                 class="ova-elems-services-tab-btn">
-                Get Website Setup – Just $5
+                Get Website Setup – Just $10
             </a>
         </div>
     </div>
@@ -67,7 +67,7 @@
         <div class="ova-elems-services-tab-card-footer">
             <a href=<?= OVA_ELEMS_SERVICES_URL . '/instant-seo-health-report' ?> target="_blank"
                 class="ova-elems-services-tab-btn">
-                Get SEO Audit – Just $5
+                Get SEO Audit – Just $15
             </a>
         </div>
     </div>
@@ -104,7 +104,7 @@
         <div class="ova-elems-services-tab-card-footer">
             <a href=<?= OVA_ELEMS_SERVICES_URL . '/boost-your-website-speed' ?> target="_blank"
                 class="ova-elems-services-tab-btn">
-                Speed Up My Site – Just $7
+                Speed Up My Site – Just $20
             </a>
         </div>
     </div>
@@ -143,7 +143,7 @@
         <div class="ova-elems-services-tab-card-footer">
             <a href=<?= OVA_ELEMS_SERVICES_URL . '/custom-wordpress-feature' ?> target="_blank"
                 class="ova-elems-services-tab-btn">
-                Request Custom Feature – $10
+                Request Custom Feature – $20
             </a>
         </div>
     </div>
@@ -181,7 +181,7 @@
         <div class="ova-elems-services-tab-card-footer">
             <a href=<?= OVA_ELEMS_SERVICES_URL . '/custom-slider-design-service' ?> target="_blank"
                 class="ova-elems-services-tab-btn">
-                Design Your Slider – Just $3
+                Design Your Slider – Just $15
             </a>
         </div>
     </div>
