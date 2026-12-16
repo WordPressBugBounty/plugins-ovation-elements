@@ -4,7 +4,7 @@ Tags: image-slider, responsive-slider, slideshow, wordPress-slider, video-slider
 Requires at least: 5.2
 Tested up to: 7.1
 Requires PHP: 7.2
-Stable tag: 1.2.8
+Stable tag: 1.2.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -78,6 +78,9 @@ Get started immediately with our collection of [Free WordPress Themes](https://w
 The Ovation Elements WordPress Plugin is your all-in-one solution for creating beautiful, professional, and highly functional sliders. Transform your website today and deliver a visually engaging experience that captivates your visitors and enhances your brand’s online presence.
 
 == Changelog ==
+
+= 1.2.9 - 2026-16-12 =
+* Minor Fixes.
 
 = 1.2.8 - 2026-10-07 =
 * Updated the WordPress Theme Bundle price to $129 in the admin notice banner, the block editor sidebar banner and the readme.
