@@ -2,9 +2,9 @@
 Contributors: pewilliams
 Tags: image-slider, responsive-slider, slideshow, wordPress-slider, video-slider
 Requires at least: 5.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.2
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -79,10 +79,14 @@ The Ovation Elements WordPress Plugin is your all-in-one solution for creating b
 
 == Changelog ==
 
-= 1.3.0 - 2026-17-12 =
+= 1.3.1 - 2026-12-25 =
+* Removed the AI Theme Finder admin page.
+* Tested up to WordPress 7.2.
+
+= 1.3.0 - 2026-12-17 =
 * Updated the WordPress Theme Bundle price to $99 in the admin notice banner, the theme preview modal and the readme.
 
-= 1.2.9 - 2026-16-12 =
+= 1.2.9 - 2026-12-16 =
 * Minor Fixes.
 
 = 1.2.8 - 2026-10-07 =
